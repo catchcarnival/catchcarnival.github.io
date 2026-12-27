@@ -1,8 +1,16 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.catchcarnival.app",
-        "sha256_cert_fingerprints": ["4A:B0:7D:4E:82:A2:FF:D3:18:64:C3:32:AD:05:93:79:9E:6A:F1:20:A4:78:3D:0D:53:00:19:22:F5:AC:51:D3"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.catchcarnival.app",
+      "sha256_cert_fingerprints": [
+        "19:AE:BC:9E:DB:D9:9B:6E:04:B1:78:AE:5D:36:83:A4:36:A8:FC:6D:B1:8F:0C:C1:D5:A2:53:87:DB:F3:F2:55",
+        "46:FB:90:6A:46:65:66:FB:93:98:DC:B7:29:17:B0:F0:AC:28:39:F9:72:A8:FD:E8:0C:3A:69:D9:3F:F2:8F:E9",
+        "4A:B0:7D:4E:82:A2:FF:D3:18:64:C3:32:AD:05:93:79:9E:6A:F1:20:A4:78:3D:0D:53:00:19:22:F5:AC:51:D3"
+      ]
+    }
+  }
+]
