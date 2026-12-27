@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.catchcarnival.app",
+        "sha256_cert_fingerprints": ["4A:B0:7D:4E:82:A2:FF:D3:18:64:C3:32:AD:05:93:79:9E:6A:F1:20:A4:78:3D:0D:53:00:19:22:F5:AC:51:D3"]
+      }
+    }]
